@@ -17,8 +17,13 @@ FROM runpod/worker-comfyui:5.10.0-base-cuda12.8.1
 
 ARG COMFYUI_VERSION=0.46.4
 
-# Upgrade ComfyUI in the existing workspace (same comfy-cli the base used).
-RUN /usr/bin/yes | comfy --workspace /comfyui install --version "${COMFYUI_VERSION}" --cuda-version "12.8" --nvidia
+# Upgrade ComfyUI (same comfy-cli the base used). comfy-cli refuses to install
+# over an existing workspace, so move the old one aside first, install fresh,
+# and keep the base image's extra_model_paths.yaml (network-volume paths).
+RUN mv /comfyui /comfyui-old && \
+    /usr/bin/yes | comfy --workspace /comfyui install --version "${COMFYUI_VERSION}" --cuda-version "12.8" --nvidia && \
+    (cp -n /comfyui-old/extra_model_paths.yaml /comfyui/extra_model_paths.yaml || true) && \
+    rm -rf /comfyui-old
 
 # Mirror the new ComfyUI's dependencies into /opt/venv (the venv start.sh
 # launches ComfyUI with), following the base image's recipe: torch cu128
