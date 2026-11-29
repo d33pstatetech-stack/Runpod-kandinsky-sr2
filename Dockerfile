@@ -1,1 +1,54 @@
-IyBLYW5kaW5za3kgSW1hZ2VTUiAyLjAgdXBzY2FsZXIgYXMgYSBSdW5Qb2QgU2VydmVybGVzcyB3b3JrZXIuCiMgQmFzZWQgb24gUnVuUG9kJ3Mgb2ZmaWNpYWwgd29ya2VyLWNvbWZ5dWkuIEl0cyBwaW5uZWQgQ29tZnlVSSAoMC4zNC4wKSBpcyB0b28KIyBvbGQgZm9yIHRoZXNlIG5vZGVzOiB0aGUgcGFjayBpbXBvcnRzIGNvbWZ5LnN0b3JhZ2UgYW5kIG90aGVyIG1vZHVsZXMgdGhhdAojIG9ubHkgZXhpc3QgaW4gbmV3ZXIgQ29tZnlVSSwgc28gb24gdGhlIHN0b2NrIGJhc2UgdGhlIHBhY2sgZmFpbHMgdG8gbG9hZCBhbmQKIyBDb21meVVJIHJlcG9ydHMgdGhlIG5vZGUgdHlwZXMgYXMgbWlzc2luZy4gVGhpcyBEb2NrZXJmaWxlIHRoZXJlZm9yZSB1cGdyYWRlcwojIENvbWZ5VUkgaW4gdGhlIHdvcmtzcGFjZSB0byBhIGN1cnJlbnQgcmVsZWFzZSBhbmQgbWlycm9ycyBpdHMgZGVwZW5kZW5jaWVzCiMgaW50byB0aGUgbGF1bmNoIHZlbnYgKC9vcHQvdmVudikgdGhlIHNhbWUgd2F5IHRoZSBiYXNlIGltYWdlIGRvZXMuCiMgQWRkczoKIyAgIC0gUmVhbFJlYmVsQUkvQ29tZnlVSS1LYW5kaW5za3ktSW1hZ2VTUjJfR0dVRiBjdXN0b20gbm9kZXMgKHBpbm5lZCBjb21taXQpCiMgICAtIGthbmRpbnNreS1pbWFnZXNyLTIuMC1pbnQ4LWNvbnZyb3Quc2FmZXRlbnNvcnMgKH40LjAgR0IsIHJlY29tbWVuZGVkIGRlZmF1bHQpCiMgICAgIGZyb20gTmlkQWxsL0thbmRpbnNreS1JbWFnZVNSLTIuMC1Db21meVVJIG9uIEh1Z2dpbmcgRmFjZQojICAgLSBGTFVYLjEgVkFFIGFlLnNhZmV0ZW5zb3JzICh+MC4xNyBHQikgZnJvbSBrYW5kaW5za3lsYWIvS2FuZGluc2t5LUltYWdlU1ItMi4wCiMgICAgICh0aGUgQkZMIEZMVVguMS1zY2huZWxsIHJlcG8gaXMgbGljZW5zZS1nYXRlZCBvbiBIdWdnaW5nIEZhY2UgYW5kIG5lZWRzIGEKIyAgICAgdG9rZW47IEthbmRpbnNreSdzIG93biByZWxlYXNlIGJ1bmRsZXMgdGhlIHNhbWUgRkxVWC4xIFZBRSBwdWJsaWNseSwgaW4KIyAgICAgZGlmZnVzZXJzIGZvcm1hdCwgd2hpY2ggQ29tZnlVSSBjb252ZXJ0cyBhdXRvbWF0aWNhbGx5IG9uIGxvYWQpCkZST00gcnVucG9kL3dvcmtlci1jb21meXVpOjUuMTAuMC1iYXNlLWN1ZGExMi44LjEKCkFSRyBDT01GWVVJX1ZFUlNJT049MC40Ni40CgojIFVwZ3JhZGUgQ29tZnlVSSBpbiB0aGUgZXhpc3Rpbmcgd29ya3NwYWNlIChzYW1lIGNvbWZ5LWNsaSB0aGUgYmFzZSB1c2VkKS4KUlVOIC91c3IvYmluL3llcyB8IGNvbWZ5IC0td29ya3NwYWNlIC9jb21meXVpIGluc3RhbGwgLS12ZXJzaW9uICIke0NPTUZZVUlfVkVSU0lPTn0iIC0tY3VkYS12ZXJzaW9uICIxMi44IiAtLW52aWRpYQoKIyBNaXJyb3IgdGhlIG5ldyBDb21meVVJJ3MgZGVwZW5kZW5jaWVzIGludG8gL29wdC92ZW52ICh0aGUgdmVudiBzdGFydC5zaAojIGxhdW5jaGVzIENvbWZ5VUkgd2l0aCksIGZvbGxvd2luZyB0aGUgYmFzZSBpbWFnZSdzIHJlY2lwZTogdG9yY2ggY3UxMjgKIyBmaXJzdCBzbyBQeVBJIGRvZXMgbm90IHB1bGwgYSBDVURBIDEzIGJ1aWxkLCB0aGVuIENvbWZ5VUkncyByZXF1aXJlbWVudHMsCiMgdGhlbiB0aGUgdHJhbnNmb3JtZXJzIC8gaHVnZ2luZ2ZhY2UtaHViIHBpbnMgdGhlIGJhc2UgaW1hZ2UgYXBwbGllcy4KUlVOIHV2IHBpcCBpbnN0YWxsIHRvcmNoPT0yLjExLjAgdG9yY2h2aXNpb249PTAuMjYuMCB0b3JjaGF1ZGlvPT0yLjExLjAgXAogICAgICAtLWluZGV4LXVybCBodHRwczovL2Rvd25sb2FkLnB5dG9yY2gub3JnL3dobC9jdTEyOCBcCiAgICAmJiB1diBwaXAgaW5zdGFsbCAtciAvY29tZnl1aS9yZXF1aXJlbWVudHMudHh0IFwKICAgICYmIHV2IHBpcCBpbnN0YWxsICJ0cmFuc2Zvcm1lcnM+PTQuNTAuMyw8NSIgImh1Z2dpbmdmYWNlLWh1YjwxLjAiCgojIEN1c3RvbSBub2RlcyAodGhlIHJlcG8gSmVycnkgc3BlY2lmaWVkKS4gUGlubmVkIHRvIHRoZSBjb21taXQgY2hlY2tlZCAyMDI2LTExLTI4LgpSVU4gY2QgL2NvbWZ5dWkvY3VzdG9tX25vZGVzICYmIFwKICAgIGdpdCBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20vUmVhbFJlYmVsQUkvQ29tZnlVSS1LYW5kaW5za3ktSW1hZ2VTUjJfR0dVRi5naXQgJiYgXAogICAgY2QgQ29tZnlVSS1LYW5kaW5za3ktSW1hZ2VTUjJfR0dVRiAmJiBcCiAgICBnaXQgY2hlY2tvdXQgYWRjMjNiMDg4OTg0YzE2NGY4OTllYmUzNzEwYTFlNzA5MmI4MGRkZQoKIyBUaGUgbm9kZXMgbmVlZCBjb21meS1raXRjaGVuID49IDAuMi4zNiBmb3IgdGhlIElOVDgvVzRBOCBmdXNlZCBDVURBIHBhdGhzLgojIFJlY2VudCBDb21meVVJIGFscmVhZHkgZGVwZW5kcyBvbiBjb21meS1raXRjaGVuOyB0aGlzIG1ha2VzIHRoZSBmbG9vciBleHBsaWNpdC4KUlVOIHV2IHBpcCBpbnN0YWxsIC1VICJjb21meS1raXRjaGVuPj0wLjIuMzYiCgojIE1vZGVscyBiYWtlZCBpbnRvIHRoZSBpbWFnZSBzbyB3b3JrZXJzIGNvbGQtc3RhcnQgcmVhZHkgKG5vIG5ldHdvcmsgdm9sdW1lIG5lZWRlZCkuClJVTiB3Z2V0IC1xIC1PIC9jb21meXVpL21vZGVscy9kaWZmdXNpb25fbW9kZWxzL2thbmRpbnNreS1pbWFnZXNyLTIuMC1pbnQ4LWNvbnZyb3Quc2FmZXRlbnNvcnMgXAogICAgaHR0cHM6Ly9odWdnaW5nZmFjZS5jby9OaWRBbGwvS2FuZGluc2t5LUltYWdlU1ItMi4wLUNvbWZ5VUkvcmVzb2x2ZS9tYWluL2thbmRpbnNreS1pbWFnZXNyLTIuMC1pbnQ4LWNvbnZyb3Quc2FmZXRlbnNvcnMKClJVTiB3Z2V0IC1xIC1PIC9jb21meXVpL21vZGVscy92YWUvYWUuc2FmZXRlbnNvcnMgXAogICAgaHR0cHM6Ly9odWdnaW5nZmFjZS5jby9rYW5kaW5za3lsYWIvS2FuZGluc2t5LUltYWdlU1ItMi4wL3Jlc29sdmUvbWFpbi92YWUvZGlmZnVzaW9uX3B5dG9yY2hfbW9kZWwuc2FmZXRlbnNvcnMKCiMgQnVpbGQtdGltZSBzbW9rZSB0ZXN0IChzYW1lIG9uZSB0aGUgYmFzZSBpbWFnZSBydW5zKTogc3RhcnQgQ29tZnlVSSBvbiBDUFUgc28KIyBhIG5vZGUgcGFjayB0aGF0IGZhaWxzIHRvIGltcG9ydCBmYWlscyB0aGUgYnVpbGQgaGVyZSBpbnN0ZWFkIG9mIGF0IHJ1bnRpbWUuClJVTiBjZCAvY29tZnl1aSAmJiB0aW1lb3V0IDYwMCBweXRob24gbWFpbi5weSAtLXF1aWNrLXRlc3QtZm9yLWNpIC0tY3B1CgojIFJlYWR5LW1hZGUgQVBJIHdvcmtmbG93cyAoMnggYW5kIDR4KSBzaGlwcGVkIGZvciByZWZlcmVuY2UvdGVzdGluZy4KQ09QWSB3b3JrZmxvd3MvIC93b3JrZmxvd3MvCg==
+# Kandinsky ImageSR 2.0 upscaler as a RunPod Serverless worker.
+# Based on RunPod's official worker-comfyui. Its pinned ComfyUI (0.34.0) is too
+# old for these nodes: the pack imports comfy.storage and other modules that
+# only exist in newer ComfyUI, so on the stock base the pack fails to load and
+# ComfyUI reports the node types as missing. This Dockerfile therefore upgrades
+# ComfyUI in the workspace to a current release and mirrors its dependencies
+# into the launch venv (/opt/venv) the same way the base image does.
+# Adds:
+#   - RealRebelAI/ComfyUI-Kandinsky-ImageSR2_GGUF custom nodes (pinned commit)
+#   - kandinsky-imagesr-2.0-int8-convrot.safetensors (~4.0 GB, recommended default)
+#     from NidAll/Kandinsky-ImageSR-2.0-ComfyUI on Hugging Face
+#   - FLUX.1 VAE ae.safetensors (~0.17 GB) from kandinskylab/Kandinsky-ImageSR-2.0
+#     (the BFL FLUX.1-schnell repo is license-gated on Hugging Face and needs a
+#     token; Kandinsky's own release bundles the same FLUX.1 VAE publicly, in
+#     diffusers format, which ComfyUI converts automatically on load)
+FROM runpod/worker-comfyui:5.10.0-base-cuda12.8.1
+
+ARG COMFYUI_VERSION=0.46.4
+
+# Upgrade ComfyUI in the existing workspace (same comfy-cli the base used).
+RUN /usr/bin/yes | comfy --workspace /comfyui install --version "${COMFYUI_VERSION}" --cuda-version "12.8" --nvidia
+
+# Mirror the new ComfyUI's dependencies into /opt/venv (the venv start.sh
+# launches ComfyUI with), following the base image's recipe: torch cu128
+# first so PyPI does not pull a CUDA 13 build, then ComfyUI's requirements,
+# then the transformers / huggingface-hub pins the base image applies.
+RUN uv pip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 \
+      --index-url https://download.pytorch.org/whl/cu128 \
+    && uv pip install -r /comfyui/requirements.txt \
+    && uv pip install "transformers>=4.50.3,<5" "huggingface-hub<1.0"
+
+# Custom nodes (the repo Jerry specified). Pinned to the commit checked 2026-11-28.
+RUN cd /comfyui/custom_nodes && \
+    git clone https://github.com/RealRebelAI/ComfyUI-Kandinsky-ImageSR2_GGUF.git && \
+    cd ComfyUI-Kandinsky-ImageSR2_GGUF && \
+    git checkout adc23b088984c164f899ebe3710a1e7092b80dde
+
+# The nodes need comfy-kitchen >= 0.2.36 for the INT8/W4A8 fused CUDA paths.
+# Recent ComfyUI already depends on comfy-kitchen; this makes the floor explicit.
+RUN uv pip install -U "comfy-kitchen>=0.2.36"
+
+# Models baked into the image so workers cold-start ready (no network volume needed).
+RUN wget -q -O /comfyui/models/diffusion_models/kandinsky-imagesr-2.0-int8-convrot.safetensors \
+    https://huggingface.co/NidAll/Kandinsky-ImageSR-2.0-ComfyUI/resolve/main/kandinsky-imagesr-2.0-int8-convrot.safetensors
+
+RUN wget -q -O /comfyui/models/vae/ae.safetensors \
+    https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0/resolve/main/vae/diffusion_pytorch_model.safetensors
+
+# Build-time smoke test (same one the base image runs): start ComfyUI on CPU so
+# a node pack that fails to import fails the build here instead of at runtime.
+RUN cd /comfyui && timeout 600 python main.py --quick-test-for-ci --cpu
+
+# Ready-made API workflows (2x and 4x) shipped for reference/testing.
+COPY workflows/ /workflows/
